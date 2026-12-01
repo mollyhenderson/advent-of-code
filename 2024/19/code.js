@@ -1,4 +1,4 @@
-const { getLines } = require('../../utils/helpers')
+const { getLines, sum } = require('../../utils/helpers')
 
 const parseInput = (input) => {
   const lines = getLines(input)
@@ -17,18 +17,22 @@ const recurse = (design, towels) => {
     return memo[design]
   }
 
-  const options = towels.filter((towel) => {
-    if (design.startsWith(towel)) {
-      return recurse(design.slice(towel.length), towels)
-    }
-  })
-
-  memo[design] = options.length
-  return options.length
+  const count = sum(
+    towels.map((towel) => {
+      if (design.startsWith(towel)) {
+        return recurse(design.slice(towel.length), towels)
+      }
+      return 0
+    })
+  )
+  memo[design] = count
+  return count
 }
 
 module.exports.answer2 = (input) => {
-  return 'This function is not yet implemented!'
+  const { towels, designs } = parseInput(input)
+
+  return sum(designs.map((design) => recurse(design, towels)))
 }
 
 module.exports.answer1 = (input) => {
