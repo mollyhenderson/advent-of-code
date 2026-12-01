@@ -3,6 +3,17 @@ const path = require('path')
 const { program, Option } = require('commander')
 const { Languages } = require('./utils/scriptUtils')
 
+const tsContents = `import { getLines } from '../../utils/helpers.js'
+
+export const answer2 = (input) => {
+  return 'This function is not yet implemented!'
+}
+
+export const answer1 = (input) => {
+  return 'This function is not yet implemented!'
+}
+`
+
 const jsContents = `const { getLines } = require('../../utils/helpers')
 
 module.exports.answer2 = (input) => {
@@ -26,7 +37,11 @@ def answer1(filename):
 program
   .argument('<year>', 'YYYY')
   .argument('<day>', 'DD')
-  .addOption(new Option('-l, --language <language>', 'Which language to generate.').choices(Object.values(Languages)).default(Languages.JAVASCRIPT))
+  .addOption(
+    new Option('-l, --language <language>', 'Which language to generate.')
+      .choices(Object.values(Languages))
+      .default(Languages.TYPESCRIPT),
+  )
   .action((year, day, { language }) => {
     const directory = path.join(process.cwd(), year, day)
 
@@ -34,19 +49,24 @@ program
       fs.mkdirSync(directory)
     } catch (err) {
       console.log(err)
-      console.error('Directory already exists! If you\'re sure you want to continue, please delete the directory first.', { directory })
+      console.error(
+        "Directory already exists! If you're sure you want to continue, please delete the directory first.",
+        { directory },
+      )
       return
     }
 
     if (language === Languages.PYTHON) {
       const codeFile = path.join(directory, 'code.py')
       fs.writeFileSync(codeFile, pyContents)
-    } else {
+    } else if (language === Languages.JAVASCRIPT) {
       const codeFile = path.join(directory, 'code.js')
       fs.writeFileSync(codeFile, jsContents)
+    } else {
+      const codeFile = path.join(directory, 'code.ts')
+      fs.writeFileSync(codeFile, tsContents)
     }
 
-    
     const testInputFile = path.join(directory, 'test_input.txt')
     const inputFile = path.join(directory, 'input.txt')
 
