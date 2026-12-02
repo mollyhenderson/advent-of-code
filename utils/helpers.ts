@@ -7,13 +7,13 @@ export const int = (str: string) => parseInt(str, 10)
 export const times = <T>(num: number, cb: (i: number) => T[]) =>
   [...Array(num)].map((_, i) => cb(i))
 
-export const parseNumbers = (input) => input.match(/(-*\d+)/g).map(int)
+export const parseNumbers = (input: string) => input.match(/(-*\d+)/g).map(int)
 
-export const sum = (input) => input.reduce((sum, curr) => sum + curr, 0)
+export const sum = (input: number[]) => input.reduce((sum, curr) => sum + curr, 0)
 
-export const isEven = (num) => num % 2 === 0
+export const isEven = (num: number) => num % 2 === 0
 
-export const isOdd = (num) => num % 2 !== 0
+export const isOdd = (num: number) => num % 2 !== 0
 
 export class PoppableSet extends Set {
   pop() {
