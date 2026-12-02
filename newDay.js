@@ -5,11 +5,11 @@ const { Languages } = require('./utils/scriptUtils')
 
 const tsContents = `import { getLines } from '../../utils/helpers.js'
 
-export const answer2 = (input) => {
+export const answer2 = (input: string) => {
   return 'This function is not yet implemented!'
 }
 
-export const answer1 = (input) => {
+export const answer1 = (input: string) => {
   return 'This function is not yet implemented!'
 }
 `
