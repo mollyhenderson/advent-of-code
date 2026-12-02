@@ -1,4 +1,4 @@
-const helpers = require('../../utils/helpers')
+const helpers = require('../../utils/helpers.ts')
 
 const parseInput = (input) => helpers.getLines(input).map(line => [...line].map(helpers.int))
 

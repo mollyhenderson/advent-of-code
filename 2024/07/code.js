@@ -1,4 +1,4 @@
-const { getLines, sum } = require('../../utils/helpers')
+const { getLines, sum } = require('../../utils/helpers.ts')
 
 class Equation {
   constructor(line) {

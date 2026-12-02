@@ -1,4 +1,4 @@
-const { getLines, int, sum } = require('../../utils/helpers')
+const { getLines, int, sum } = require('../../utils/helpers.ts')
 
 class Button {
   constructor(line, cost) {

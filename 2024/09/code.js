@@ -1,4 +1,4 @@
-const { isEven, times, int } = require('../../utils/helpers')
+const { isEven, times, int } = require('../../utils/helpers.ts')
 
 class Block {
   constructor(num, isFreeSpace, id) {

@@ -1,4 +1,4 @@
-const { int, parseNumbers } = require('../../utils/helpers')
+const { int, parseNumbers } = require('../../utils/helpers.ts')
 
 const blink = (nums) => {
   const res = []

@@ -1,5 +1,5 @@
 const { groupBy, uniqBy } = require('lodash')
-const { Map, Node } = require('../../utils/helpers')
+const { Map, Node } = require('../../utils/helpers.ts')
 
 class AntennaNode extends Node {
   isAntinode = false

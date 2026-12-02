@@ -1,20 +1,21 @@
-const getLines = (input) => input.split('\n')
+export const getLines = (input: string) => input.split('\n')
 
-const getCharacters = (input) => input.split('')
+export const getCharacters = (input: string) => input.split('')
 
-const int = (str) => parseInt(str, 10)
+export const int = (str: string) => parseInt(str, 10)
 
-const times = (num, cb) => [...Array(num)].map((_, i) => cb(i))
+export const times = <T>(num: number, cb: (i: number) => T[]) =>
+  [...Array(num)].map((_, i) => cb(i))
 
-const parseNumbers = (input) => input.match(/(-*\d+)/g).map(int)
+export const parseNumbers = (input) => input.match(/(-*\d+)/g).map(int)
 
-const sum = (input) => input.reduce((sum, curr) => sum + curr, 0)
+export const sum = (input) => input.reduce((sum, curr) => sum + curr, 0)
 
-const isEven = (num) => num % 2 === 0
+export const isEven = (num) => num % 2 === 0
 
-const isOdd = (num) => num % 2 !== 0
+export const isOdd = (num) => num % 2 !== 0
 
-class PoppableSet extends Set {
+export class PoppableSet extends Set {
   pop() {
     const item = this.values().next().value
     this.delete(item)
@@ -23,7 +24,7 @@ class PoppableSet extends Set {
 }
 
 // Basic node. Handles parsing input; can be extended to add additional functionality
-class Node {
+export class Node {
   char
   x
   y
@@ -44,13 +45,13 @@ class Node {
 }
 
 // Basic map. Handles parsing input; can be extended to add additional functionality.
-class Map {
+export class Map {
   matrix
 
   constructor(input, nodeClass = Node) {
     if (!input) return
     this.matrix = getLines(input).map((l, i) =>
-      getCharacters(l).map((c, j) => new nodeClass(c, j, i))
+      getCharacters(l).map((c, j) => new nodeClass(c, j, i)),
     )
   }
 
@@ -109,7 +110,10 @@ class Map {
 }
 
 let id = 0
-class CountNode {
+export class CountNode {
+  id
+  character
+
   count = 0
   value = 1
 
@@ -126,7 +130,11 @@ class CountNode {
     return this.count
   }
 }
-class SafeMatrix {
+
+export class SafeMatrix {
+  matrix
+  fallback
+
   constructor(input, fallback) {
     this.matrix = getLines(input).map((line) => {
       const chars = getCharacters(line)
@@ -192,7 +200,7 @@ class SafeMatrix {
   }
 }
 
-class GrowingMap {
+export class GrowingMap {
   #map
   #fillChar
 
@@ -237,13 +245,13 @@ class GrowingMap {
     while (x < this.#minX) {
       this.#minX--
       Object.values(this.#map).forEach(
-        (row) => (row[this.#minX] = this.#fillChar)
+        (row) => (row[this.#minX] = this.#fillChar),
       )
     }
     while (x > this.#maxX) {
       this.#maxX++
       Object.values(this.#map).forEach(
-        (row) => (row[this.#maxX] = this.#fillChar)
+        (row) => (row[this.#maxX] = this.#fillChar),
       )
     }
   }
@@ -258,20 +266,4 @@ class GrowingMap {
     }
     return str
   }
-}
-
-module.exports = {
-  PoppableSet,
-  Node,
-  Map,
-  getLines,
-  getCharacters,
-  int,
-  times,
-  parseNumbers,
-  sum,
-  isEven,
-  isOdd,
-  SafeMatrix,
-  GrowingMap,
 }

@@ -1,4 +1,4 @@
-const { getLines } = require('../../utils/helpers')
+const { getLines } = require('../../utils/helpers.ts')
 const _ = require('lodash')
 
 module.exports.answer2 = (input) => {

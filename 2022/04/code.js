@@ -1,4 +1,4 @@
-const helpers = require('../../utils/helpers')
+const helpers = require('../../utils/helpers.ts')
 
 const fullyContains = (start1, end1, start2, end2) => {
   if (start1 === start2 || end1 === end2) return true

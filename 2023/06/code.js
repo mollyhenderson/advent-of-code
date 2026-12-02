@@ -1,4 +1,4 @@
-const { getLines, parseNumbers, int } = require('../../utils/helpers')
+const { getLines, parseNumbers, int } = require('../../utils/helpers.ts')
 
 const parseInput = (input) => {
   const lines = getLines(input)

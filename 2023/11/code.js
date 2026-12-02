@@ -1,4 +1,4 @@
-const { getLines, sum } = require('../../utils/helpers')
+const { getLines, sum } = require('../../utils/helpers.ts')
 
 let id = 1
 class Node {

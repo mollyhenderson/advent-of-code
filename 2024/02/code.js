@@ -1,4 +1,4 @@
-const { getLines, parseNumbers } = require('../../utils/helpers')
+const { getLines, parseNumbers } = require('../../utils/helpers.ts')
 
 function isSafe(report) {
   const diffs = []

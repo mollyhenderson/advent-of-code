@@ -1,4 +1,4 @@
-const { getLines } = require('../../utils/helpers')
+const { getLines } = require('../../utils/helpers.ts')
 
 const parseLine = (line) => {
   const [, dir, n] = line.match(/(L|R)(\d+)/)

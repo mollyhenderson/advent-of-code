@@ -1,4 +1,4 @@
-import { getLines, int } from '../../utils/helpers.js'
+import { getLines, int } from '../../utils/helpers'
 
 const sortByFrequency = (list, dir = 'desc'): any[] => {
   const counts: Record<any, number> = {}

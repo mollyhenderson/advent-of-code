@@ -1,4 +1,4 @@
-const { getLines, getCharacters, int } = require('../../utils/helpers')
+const { getLines, getCharacters, int } = require('../../utils/helpers.ts')
 
 const isInt = (c) => c == int(c)
 const reverseString = (s) => s.split('').reverse().join('')

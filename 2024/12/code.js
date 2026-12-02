@@ -1,4 +1,4 @@
-const { sum, Node, Map } = require('../../utils/helpers')
+const { sum, Node, Map } = require('../../utils/helpers.ts')
 
 class Plot extends Node {}
 

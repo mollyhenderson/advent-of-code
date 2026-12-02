@@ -1,4 +1,4 @@
-const { Map } = require('../../utils/helpers')
+const { Map } = require('../../utils/helpers.ts')
 
 const traverseBFS = (s, map) => {
   let splitCount = 0

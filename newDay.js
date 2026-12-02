@@ -3,7 +3,7 @@ const path = require('path')
 const { program, Option } = require('commander')
 const { Languages } = require('./utils/scriptUtils')
 
-const tsContents = `import { getLines } from '../../utils/helpers.js'
+const tsContents = `import { getLines } from '../../utils/helpers'
 
 export const answer2 = (input: string) => {
   return 'This function is not yet implemented!'
@@ -14,7 +14,7 @@ export const answer1 = (input: string) => {
 }
 `
 
-const jsContents = `const { getLines } = require('../../utils/helpers')
+const jsContents = `const { getLines } = require('../../utils/helpers.ts')
 
 module.exports.answer2 = (input) => {
   return 'This function is not yet implemented!'

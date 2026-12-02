@@ -1,4 +1,4 @@
-const { int, SafeMatrix } = require('../../utils/helpers')
+const { int, SafeMatrix } = require('../../utils/helpers.ts')
 
 const isASymbol = (c) => !c.match(/[.0-9]/)
 

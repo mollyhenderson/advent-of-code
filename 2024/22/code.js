@@ -1,4 +1,4 @@
-const { getLines, int } = require('../../utils/helpers')
+const { getLines, int } = require('../../utils/helpers.ts')
 
 const mixAndPrune = (secretNumber, other) => {
   secretNumber = (secretNumber ^ other) >>> 0

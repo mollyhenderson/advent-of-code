@@ -1,4 +1,4 @@
-const { Map } = require('../../utils/helpers')
+const { Map } = require('../../utils/helpers.ts')
 
 const getNeighbors = (map, x, y) => {
   const neighbors = []

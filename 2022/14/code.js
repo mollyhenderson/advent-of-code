@@ -1,4 +1,4 @@
-const helpers = require('../../utils/helpers')
+const helpers = require('../../utils/helpers.ts')
 
 const print = (grid) => {
   for (let i = 0; i < grid.length; i++) {

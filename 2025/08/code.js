@@ -1,4 +1,4 @@
-const { getLines, PoppableSet } = require('../../utils/helpers')
+const { getLines, PoppableSet } = require('../../utils/helpers.ts')
 
 class Point {
   connections = []

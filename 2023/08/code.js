@@ -1,4 +1,4 @@
-const { getLines } = require('../../utils/helpers')
+const { getLines } = require('../../utils/helpers.ts')
 
 class Node {
   constructor(line) {

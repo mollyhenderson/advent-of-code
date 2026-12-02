@@ -1,4 +1,4 @@
-const { getLines, int } = require('../../utils/helpers')
+const { getLines, int } = require('../../utils/helpers.ts')
 
 class Instruction {
   constructor(a, b, computer) {

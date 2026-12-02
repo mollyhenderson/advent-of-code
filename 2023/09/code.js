@@ -1,4 +1,4 @@
-const { getLines, parseNumbers, sum } = require('../../utils/helpers')
+const { getLines, parseNumbers, sum } = require('../../utils/helpers.ts')
 
 class Sequence {
   constructor(line) {

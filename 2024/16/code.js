@@ -1,5 +1,5 @@
 const { uniqBy } = require('lodash')
-const { getLines, Map, Node } = require('../../utils/helpers')
+const { getLines, Map, Node } = require('../../utils/helpers.ts')
 const PriorityQueue = require('../../utils/pq')
 
 const DIR_CHAR_MAP = {

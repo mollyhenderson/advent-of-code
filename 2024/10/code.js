@@ -1,5 +1,5 @@
 const { uniqBy } = require('lodash')
-const { getLines, Map, Node } = require('../../utils/helpers')
+const { getLines, Map, Node } = require('../../utils/helpers.ts')
 
 class TopoNode extends Node {
   trails = []

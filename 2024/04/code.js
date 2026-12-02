@@ -1,4 +1,4 @@
-const { getLines, getCharacters } = require('../../utils/helpers')
+const { getLines, getCharacters } = require('../../utils/helpers.ts')
 
 let LETTERS
 

@@ -1,4 +1,4 @@
-const helpers = require('../../utils/helpers')
+const helpers = require('../../utils/helpers.ts')
 
 module.exports.answer2 = (input) => {
   const chars = helpers.getCharacters(input)

@@ -4,7 +4,7 @@ const {
   Map,
   sum,
   getCharacters,
-} = require('../../utils/helpers')
+} = require('../../utils/helpers.ts')
 
 class RobotGrid extends Map {
   constructor(input) {

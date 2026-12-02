@@ -1,4 +1,4 @@
-const { getLines, int } = require('../../utils/helpers')
+const { getLines, int } = require('../../utils/helpers.ts')
 
 const countWins = (line) => {
   const [winningSide, mySide] = line.replace(/Card\s+\d+:/, '').split('|')

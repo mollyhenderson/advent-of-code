@@ -1,6 +1,6 @@
 const { writeFileSync } = require('fs')
 const { generateSync } = require('text-to-image')
-const { getLines, Map, Node, times, int } = require('../../utils/helpers')
+const { getLines, Map, Node, times, int } = require('../../utils/helpers.ts')
 
 const MAP_X = 101
 const MAP_Y = 103
