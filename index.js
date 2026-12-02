@@ -16,7 +16,7 @@ program
   .addOption(
     new Option('-l, --language <language>', 'Which language to run.')
       .choices(Object.values(Languages))
-      .default(Languages.JAVASCRIPT),
+      .default(Languages.TYPESCRIPT),
   )
   .action((year, day, { puzzleNum, input, prod, language }) => {
     const inputFileName = input ?? (prod ? 'input.txt' : 'test_input.txt')
