@@ -1,4 +1,4 @@
-import { getCharacters } from '../../utils/helpers'
+import { getCharacters } from '../../utils/helpers.ts'
 
 const WAYPOINTS = 'roygbvroygbv'
 const FURTHEST_ORDER = 'rvbgyo'

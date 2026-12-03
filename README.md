@@ -1,19 +1,19 @@
 # Advent of Code
 
-## JS
+## TS
 
 ```
 // Create directory & boilerplate for a new day's puzzle
-$ node newDay.js <year> <day>
+$ node newDay.cjs <year> <day>
 
 // Run a puzzle
-$ node index.js <year> <day> -n <puzzle-num>
+$ node index.cjs <year> <day> -n <puzzle-num>
 ```
 ## Python
 ```
 // Create directory & boilerplate for a new day's puzzle
-$ node newDay.js <year> <day> -l python
+$ node newDay.cjs <year> <day> -l python
 
 // Run a puzzle
-$ node index.js <year> <day> -l python -n <puzzle-num>
+$ node index.cjs <year> <day> -l python -n <puzzle-num>
 ```

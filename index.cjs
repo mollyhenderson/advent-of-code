@@ -2,7 +2,7 @@ const fs = require('fs')
 const path = require('path').posix
 const { execSync } = require('child_process')
 const { program, Option } = require('commander')
-const { Languages } = require('./utils/scriptUtils')
+const { Languages } = require('./utils/scriptUtils.cjs')
 
 program
   .argument('<year>', 'YYYY')

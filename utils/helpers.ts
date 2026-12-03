@@ -9,7 +9,8 @@ export const times = <T>(num: number, cb: (i: number) => T[]) =>
 
 export const parseNumbers = (input: string) => input.match(/(-*\d+)/g).map(int)
 
-export const sum = (input: number[]) => input.reduce((sum, curr) => sum + curr, 0)
+export const sum = (input: number[]) =>
+  input.reduce((sum, curr) => sum + curr, 0)
 
 export const isEven = (num: number) => num % 2 === 0
 

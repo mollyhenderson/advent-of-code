@@ -1,9 +1,9 @@
 const fs = require('fs')
 const path = require('path')
 const { program, Option } = require('commander')
-const { Languages } = require('./utils/scriptUtils')
+const { Languages } = require('./utils/scriptUtils.cjs')
 
-const tsContents = `import { getLines } from '../../utils/helpers'
+const tsContents = `import { getLines } from '../../utils/helpers.ts'
 
 export const answer2 = (input: string) => {
   return 'This function is not yet implemented!'
